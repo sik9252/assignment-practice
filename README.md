@@ -9,3 +9,7 @@ Frontend practice assignments collected in a single repository.
 - assignment-3/
 
 Add each new challenge as a new folder under this root.
+
+## Scripts
+
+See script usage in `scripts/README.md`.
