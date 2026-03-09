@@ -4,7 +4,7 @@ Frontend practice assignments collected in a single repository.
 
 ## Structure
 
-- assignment-1/
+- mortgage-repayment-calculator/
 - assignment-2/
 - assignment-3/
 
